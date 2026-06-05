@@ -1,6 +1,9 @@
 import streamlit as st
 import requests
 import time
+import os
+
+API_URL = os.getenv("API_URL", "http://localhost:8000")
 
 st.set_page_config(
     page_title="StratusAI ",
@@ -134,7 +137,7 @@ if st.button("🚀 Run Consulting Analysis", type="primary", use_container_width
         def call_api():
             try:
                 response = requests.post(
-                    "http://localhost:8000/consult",
+                    f"{API_URL}/consult",
                     json={
                         "problem": problem,
                         "industry": industry,
