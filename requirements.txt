@@ -1,0 +1,11 @@
+langchain
+langchain-google-genai
+langgraph
+fastapi
+uvicorn
+pydantic
+python-dotenv
+tavily-python
+streamlit
+requests
+langchain-community
